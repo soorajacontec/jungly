@@ -4,10 +4,14 @@
 
 Everything is drawn live on a canvas and every animal call and piece of music is synthesized in the browser, so the whole app is a single HTML file with no build step, no framework and no audio downloads.
 
+**[▶ Play it in your browser](https://soorajacontec.github.io/jungly/)**
+
+[Games](#games) · [Screenshots](#screenshots) · [Features](#features) · [Controls](#controls) · [Android app](#android-app) · [Run it locally](#run-it-locally)
+
 <p align="center">
-  <img src="docs/screenshots/home.png" width="260" alt="Jungly landing page with a poster for each game">
-  <img src="docs/screenshots/hide-and-seek.png" width="260" alt="Hide and Seek in Whispering Woods">
-  <img src="docs/screenshots/banana-heist.png" width="260" alt="Banana Heist, first-person monkey sneaking past a gorilla">
+  <img src="docs/screenshots/home.png" width="240" alt="Jungly landing page with a poster for each game">
+  <img src="docs/screenshots/jungle-chase.png" width="240" alt="Jungle Chase">
+  <img src="docs/screenshots/river-of-danger.png" width="240" alt="The River of Danger">
 </p>
 
 ## Games
@@ -47,6 +51,35 @@ Everything is drawn live on a canvas and every animal call and piece of music is
 | **Long Jump** | Sport | Tap to run down the runway, hop two log hurdles and tap at the white line to leap into the sand pit. |
 | **Raft Rapids** | Sport | Paddle a log raft with a lion and a monkey down white water, steering through buoy gates and over friendly rocks. |
 | **Frog Hop** | Hop | Pull back and release to hop across lily pads (some drift, some sink) and tap flies for extra time. |
+
+## Features
+
+- **Installable PWA** that works offline after the first visit (manifest, icons and a service worker).
+- **Day and night** switch with stars, moon and fireflies, plus Auto to follow the device setting.
+- **Five colour skins**: Pine, Autumn, Sakura, Frost and Mystic.
+- **Natural or electronic sounds**: every animal call is generated live and randomised on each tap; generative background music.
+- **Screen layouts**: Auto, Mobile (one-hand phone column) or Tablet (bigger buttons and cards).
+- **Levels** get harder as you go: faster animals, more camouflage, more birds and gorillas.
+- **Your own recordings**: in Settings you can add CC0 audio clips for any forest animal; they are stored in the browser (IndexedDB).
+- Touch, mouse and keyboard controls; respects `prefers-reduced-motion`.
+
+## Controls
+
+| Game | Touch | Keyboard |
+| --- | --- | --- |
+| Hide and Seek, Jungle Chase, Lake Catch | Tap | Mouse click |
+| Ant Race | Tap sides or swipe for lanes, tap middle or swipe up to jump, swipe down to hide | Arrows or WASD, Space |
+| Elephant Run | Sides for lanes, swipe up to jump, swipe down to skid, tap middle to charge | Arrows or WASD, Space, Down, Enter or C |
+| Honey Hunt, Snake Snack | Drag to steer | Arrows or WASD |
+| Parrot Echo | Tap the pads | Keys 1 to 4 |
+| The Animal Kingdom | Drag to move and steer, JUMP, hold RUN | Arrows or WASD, Space |
+| The River of Danger | Drag to move, JUMP, and a contextual PULL or ACTIVATE button | Arrows or WASD, Space, E |
+| The Forgotten Jungle | On-screen arrows (hold to run) and JUMP | Arrows or A/D, Space |
+| Lantern Walk | Drag the lantern, tap a lit animal | Mouse only |
+| Frog Hop | Drag back and release to hop, tap a fly | Mouse drag |
+| Banana Heist | Sides for lanes, tap to jump, press and hold to hide | Arrows or WASD, Space, hold Shift or Down |
+
+The hint button changes per game: Hint, Slow-mo, Boost, Magnet, Scent, Distract or Dash.
 
 ## Screenshots
 
@@ -104,35 +137,6 @@ Everything is drawn live on a canvas and every animal call and piece of music is
 </tr>
 </table>
 
-## Features
-
-- **Installable PWA** that works offline after the first visit (manifest, icons and a service worker).
-- **Day and night** switch with stars, moon and fireflies, plus Auto to follow the device setting.
-- **Five colour skins**: Pine, Autumn, Sakura, Frost and Mystic.
-- **Natural or electronic sounds**: every animal call is generated live and randomised on each tap; generative background music.
-- **Screen layouts**: Auto, Mobile (one-hand phone column) or Tablet (bigger buttons and cards).
-- **Levels** get harder as you go: faster animals, more camouflage, more birds and gorillas.
-- **Your own recordings**: in Settings you can add CC0 audio clips for any forest animal; they are stored in the browser (IndexedDB).
-- Touch, mouse and keyboard controls; respects `prefers-reduced-motion`.
-
-## Controls
-
-| Game | Touch | Keyboard |
-| --- | --- | --- |
-| Hide and Seek, Jungle Chase, Lake Catch | Tap | Mouse click |
-| Ant Race | Tap sides or swipe for lanes, tap middle or swipe up to jump, swipe down to hide | Arrows or WASD, Space |
-| Elephant Run | Sides for lanes, swipe up to jump, swipe down to skid, tap middle to charge | Arrows or WASD, Space, Down, Enter or C |
-| Honey Hunt, Snake Snack | Drag to steer | Arrows or WASD |
-| Parrot Echo | Tap the pads | Keys 1 to 4 |
-| The Animal Kingdom | Drag to move and steer, JUMP, hold RUN | Arrows or WASD, Space |
-| The River of Danger | Drag to move, JUMP, and a contextual PULL or ACTIVATE button | Arrows or WASD, Space, E |
-| The Forgotten Jungle | On-screen arrows (hold to run) and JUMP | Arrows or A/D, Space |
-| Lantern Walk | Drag the lantern, tap a lit animal | Mouse only |
-| Frog Hop | Drag back and release to hop, tap a fly | Mouse drag |
-| Banana Heist | Sides for lanes, tap to jump, press and hold to hide | Arrows or WASD, Space, hold Shift or Down |
-
-The hint button changes per game: Hint, Slow-mo, Boost, Magnet, Scent, Distract or Dash.
-
 ## Android app
 
 The [`android/`](android/) folder packages the same game as an offline Android app. See [android/README.md](android/README.md) for build steps.
@@ -144,17 +148,6 @@ No install or build is needed. Serve the folder with any static server (service 
 ```bash
 python3 -m http.server 8080
 # then open http://localhost:8080
-```
-
-## App Live
-
-**[▶ Open the live app](https://soorajacontec.github.io/jungly/)**
-
-
-```bash
-git remote add origin https://github.com/soorajacontec/jungly.git
-git branch -M main
-git push -u origin main
 ```
 
 ## Project structure
