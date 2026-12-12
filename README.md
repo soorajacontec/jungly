@@ -1,18 +1,34 @@
-# Jungly
+<p align="center">
+  <img src="docs/banner.png" alt="Jungly on three phones: Jungle Chase, the game picker and The River of Danger">
+</p>
 
-**A jungle full of games.** Thirty-six animated, sound-filled mini games in one installable web app: spot animals peeking out of the forest, catch runners with a net, sneak bananas past gorillas, fly a honey bee, and more.
+<h1 align="center">Jungly</h1>
+
+<p align="center"><b>A jungle full of games</b></p>
+
+<p align="center">
+  <a href="https://soorajacontec.github.io/jungly/"><img src="https://img.shields.io/badge/%E2%96%B6-PLAY_NOW-1f5434?style=for-the-badge" alt="Play now"></a>
+  <a href="android/"><img src="https://img.shields.io/badge/Android-7%2B-1f5434?style=for-the-badge" alt="Android 7+"></a>
+  <a href="#games"><img src="https://img.shields.io/badge/games-36-1f5434?style=for-the-badge" alt="36 games"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1f5434?style=for-the-badge" alt="MIT license"></a>
+</p>
+
+Thirty-six animated, sound-filled mini games in one installable web app: spot animals peeking out of the forest, catch runners with a net, sneak bananas past gorillas, fly a honey bee, and more.
 
 Everything is drawn live on a canvas and every animal call and piece of music is synthesized in the browser, so the whole app is a single HTML file with no build step, no framework and no audio downloads.
 
-**[▶ Play it in your browser](https://soorajacontec.github.io/jungly/)**
+[Highlights](#highlights) · [Games](#games) · [Screenshots](#screenshots) · [Features](#features) · [Controls](#controls) · [Android app](#android-app) · [Run it locally](#run-it-locally)
 
-[Games](#games) · [Screenshots](#screenshots) · [Features](#features) · [Controls](#controls) · [Android app](#android-app) · [Run it locally](#run-it-locally)
+## Highlights
 
-<p align="center">
-  <img src="docs/screenshots/home.png" width="240" alt="Jungly landing page with a poster for each game">
-  <img src="docs/screenshots/jungle-chase.png" width="240" alt="Jungle Chase">
-  <img src="docs/screenshots/river-of-danger.png" width="240" alt="The River of Danger">
-</p>
+<table>
+<tr>
+<td align="center" width="25%"><img src="docs/screenshots/animal-kingdom.png" width="180" alt="The Animal Kingdom"><br><b>3D adventure</b><br><sub>Rescue animals, dodge hunters</sub></td>
+<td align="center" width="25%"><img src="docs/screenshots/jungle-football.png" width="180" alt="Jungle Football"><br><b>Sport</b><br><sub>Swipe to score in the forest</sub></td>
+<td align="center" width="25%"><img src="docs/screenshots/parrot-echo.png" width="180" alt="Parrot Echo"><br><b>Memory</b><br><sub>Copy the parrot’s tune</sub></td>
+<td align="center" width="25%"><img src="docs/screenshots/ant-race.png" width="180" alt="Ant Race"><br><b>Racing</b><br><sub>First person through giant grass</sub></td>
+</tr>
+</table>
 
 ## Games
 
@@ -158,7 +174,7 @@ manifest.json              PWA manifest
 sw.js                      service worker (offline cache)
 android/                   Android WebView wrapper and build script
 icons/                     app icons (192, 512, maskable, Apple touch)
-docs/screenshots/          images used in this README
+docs/                      banner and screenshots used in this README
 ```
 
 ## Sounds and fonts
