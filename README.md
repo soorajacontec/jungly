@@ -152,7 +152,7 @@ python3 -m http.server 8080
 
 
 ```bash
-git remote add origin https://github.com/<your-user>/jungly.git
+git remote add origin https://github.com/soorajacontec/jungly.git
 git branch -M main
 git push -u origin main
 ```
