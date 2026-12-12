@@ -48,16 +48,61 @@ Everything is drawn live on a canvas and every animal call and piece of music is
 | **Raft Rapids** | Sport | Paddle a log raft with a lion and a monkey down white water, steering through buoy gates and over friendly rocks. |
 | **Frog Hop** | Hop | Pull back and release to hop across lily pads (some drift, some sink) and tap flies for extra time. |
 
-<p align="center">
-  <img src="docs/screenshots/jungle-chase.png" width="190" alt="Jungle Chase">
-  <img src="docs/screenshots/lake-catch.png" width="190" alt="Lake Catch">
-  <img src="docs/screenshots/ant-race.png" width="190" alt="Ant Race">
-  <img src="docs/screenshots/elephant-run.png" width="190" alt="Elephant Run">
-</p>
-<p align="center">
-  <img src="docs/screenshots/honey-hunt.png" width="190" alt="Honey Hunt">
-  <img src="docs/screenshots/snake-snack.png" width="190" alt="Snake Snack">
-</p>
+## Screenshots
+
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/hide-and-seek.png" width="180" alt="Hide and Seek"><br><sub><b>Hide and Seek</b></sub></td>
+<td align="center"><img src="docs/screenshots/jungle-chase.png" width="180" alt="Jungle Chase"><br><sub><b>Jungle Chase</b></sub></td>
+<td align="center"><img src="docs/screenshots/lake-catch.png" width="180" alt="Lake Catch"><br><sub><b>Lake Catch</b></sub></td>
+<td align="center"><img src="docs/screenshots/ant-race.png" width="180" alt="Ant Race"><br><sub><b>Ant Race</b></sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/elephant-run.png" width="180" alt="Elephant Run"><br><sub><b>Elephant Run</b></sub></td>
+<td align="center"><img src="docs/screenshots/honey-hunt.png" width="180" alt="Honey Hunt"><br><sub><b>Honey Hunt</b></sub></td>
+<td align="center"><img src="docs/screenshots/banana-heist.png" width="180" alt="Banana Heist"><br><sub><b>Banana Heist</b></sub></td>
+<td align="center"><img src="docs/screenshots/snake-snack.png" width="180" alt="Snake Snack"><br><sub><b>Snake Snack</b></sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/parrot-echo.png" width="180" alt="Parrot Echo"><br><sub><b>Parrot Echo</b></sub></td>
+<td align="center"><img src="docs/screenshots/lantern-walk.png" width="180" alt="Lantern Walk"><br><sub><b>Lantern Walk</b></sub></td>
+<td align="center"><img src="docs/screenshots/paw-prints.png" width="180" alt="Paw Prints"><br><sub><b>Paw Prints</b></sub></td>
+<td align="center"><img src="docs/screenshots/chameleon-catch.png" width="180" alt="Chameleon Catch"><br><sub><b>Chameleon Catch</b></sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/owl-night-flight.png" width="180" alt="Owl Night Flight"><br><sub><b>Owl Night Flight</b></sub></td>
+<td align="center"><img src="docs/screenshots/vine-swing.png" width="180" alt="Vine Swing"><br><sub><b>Vine Swing</b></sub></td>
+<td align="center"><img src="docs/screenshots/turtle-dash.png" width="180" alt="Turtle Dash"><br><sub><b>Turtle Dash</b></sub></td>
+<td align="center"><img src="docs/screenshots/bat-sonar.png" width="180" alt="Bat Sonar"><br><sub><b>Bat Sonar</b></sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/forgotten-jungle.png" width="180" alt="The Forgotten Jungle"><br><sub><b>The Forgotten Jungle</b></sub></td>
+<td align="center"><img src="docs/screenshots/river-of-danger.png" width="180" alt="The River of Danger"><br><sub><b>The River of Danger</b></sub></td>
+<td align="center"><img src="docs/screenshots/animal-kingdom.png" width="180" alt="The Animal Kingdom"><br><sub><b>The Animal Kingdom</b></sub></td>
+<td align="center"><img src="docs/screenshots/jungle-football.png" width="180" alt="Jungle Football"><br><sub><b>Jungle Football</b></sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/animal-sprint.png" width="180" alt="Animal Sprint"><br><sub><b>Animal Sprint</b></sub></td>
+<td align="center"><img src="docs/screenshots/coconut-hoop.png" width="180" alt="Coconut Hoop"><br><sub><b>Coconut Hoop</b></sub></td>
+<td align="center"><img src="docs/screenshots/coconut-bowling.png" width="180" alt="Coconut Bowling"><br><sub><b>Coconut Bowling</b></sub></td>
+<td align="center"><img src="docs/screenshots/river-swim-race.png" width="180" alt="River Swim Race"><br><sub><b>River Swim Race</b></sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/leaf-slide.png" width="180" alt="Leaf Slide"><br><sub><b>Leaf Slide</b></sub></td>
+<td align="center"><img src="docs/screenshots/coconut-mini-golf.png" width="180" alt="Coconut Mini Golf"><br><sub><b>Coconut Mini Golf</b></sub></td>
+<td align="center"><img src="docs/screenshots/fruit-slingshot.png" width="180" alt="Fruit Slingshot"><br><sub><b>Fruit Slingshot</b></sub></td>
+<td align="center"><img src="docs/screenshots/mushroom-trampoline.png" width="180" alt="Mushroom Trampoline"><br><sub><b>Mushroom Trampoline</b></sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/tree-climb-race.png" width="180" alt="Tree Climb Race"><br><sub><b>Tree Climb Race</b></sub></td>
+<td align="center"><img src="docs/screenshots/canopy-zip-line.png" width="180" alt="Canopy Zip-line"><br><sub><b>Canopy Zip-line</b></sub></td>
+<td align="center"><img src="docs/screenshots/long-jump.png" width="180" alt="Long Jump"><br><sub><b>Long Jump</b></sub></td>
+<td align="center"><img src="docs/screenshots/raft-rapids.png" width="180" alt="Raft Rapids"><br><sub><b>Raft Rapids</b></sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/frog-hop.png" width="180" alt="Frog Hop"><br><sub><b>Frog Hop</b></sub></td>
+</tr>
+</table>
 
 ## Features
 
@@ -88,6 +133,10 @@ Everything is drawn live on a canvas and every animal call and piece of music is
 
 The hint button changes per game: Hint, Slow-mo, Boost, Magnet, Scent, Distract or Dash.
 
+## Android app
+
+The [`android/`](android/) folder packages the same game as an offline Android app. See [android/README.md](android/README.md) for build steps.
+
 ## Run it locally
 
 No install or build is needed. Serve the folder with any static server (service workers need `http://localhost` or HTTPS, not `file://`):
@@ -114,6 +163,7 @@ git push -u origin main
 index.html                 the whole app: markup, styles and game code
 manifest.json              PWA manifest
 sw.js                      service worker (offline cache)
+android/                   Android WebView wrapper and build script
 icons/                     app icons (192, 512, maskable, Apple touch)
 docs/screenshots/          images used in this README
 ```

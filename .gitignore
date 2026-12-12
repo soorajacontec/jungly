@@ -1,0 +1,7 @@
+
+# Android build output and signing keys
+android/build/
+*.apk
+*.idsig
+*.keystore
+*.jks
